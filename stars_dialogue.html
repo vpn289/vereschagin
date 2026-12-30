@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Беседа о шуньятных волдырях и белковых копошунах</title>
+  <style>
+    :root {
+      --bg-color: #0e1214;
+      --surface-color: #161c20;
+      --text-main: #e6ecee;
+      --text-muted: #8fa0a8;
+      --accent-aqua: #4dd0c8;
+      --accent-cyan: #2b8a9e;
+      --border-color: #253036;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Georgia, serif;
+      line-height: 1.78;
+      font-size: 18px;
+      padding: 2rem 1rem;
+      display: flex;
+      justify-content: center;
+    }
+
+    main {
+      max-width: 720px;
+      width: 100%;
+      background-color: var(--surface-color);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 3rem 3.5rem;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.75);
+      position: relative;
+      overflow: hidden;
+    }
+
+    main::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--accent-cyan), var(--accent-aqua));
+    }
+
+    header {
+      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .scene-tag {
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent-aqua);
+      display: block;
+      margin-bottom: 0.5rem;
+    }
+
+    h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #f2f7f8;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+    }
+
+    .meta-bar {
+      margin-top: 0.85rem;
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+    }
+
+    .epigraph {
+      text-align: right;
+      font-style: italic;
+      font-size: 0.96rem;
+      color: var(--text-muted);
+      margin-bottom: 2rem;
+      padding-left: 35%;
+    }
+
+    article p {
+      margin-bottom: 1.35rem;
+      text-align: left;
+    }
+
+    article p:last-child {
+      margin-bottom: 0;
+    }
+
+    .nav-footer {
+      margin-top: 2.75rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border-color);
+      font-family: "SF Mono", "Fira Code", Consolas, monospace;
+      font-size: 0.82rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .nav-footer a {
+      color: var(--accent-aqua);
+      text-decoration: none;
+    }
+
+    .nav-footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 640px) {
+      main {
+        padding: 1.75rem 1.4rem;
+      }
+
+      h1 {
+        font-size: 1.6rem;
+      }
+
+      .epigraph {
+        padding-left: 15%;
+      }
+
+      body {
+        font-size: 16.5px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="scene-tag">Интерлюдия &middot; Створ М-13</span>
+      <h1>Беседа о шуньятных волдырях и белковых копошунах</h1>
+      <div class="meta-bar">
+        <span>Чёнжный перезвон &middot; Интервал: четыре тысячи оборотов</span>
+      </div>
+    </header>
+
+    <div class="epigraph">Из подслушанного</div>
+
+    <article>
+      <p>&mdash; О Пресветлый и Многопятнистый Пульсатор Створа М-тринадцать! &mdash; пророкотал поляризованным лучом сквозь чёнжную линзу скромный Оранжевый Карлик с Задворков Ориона, лениво почёсывая корону протуберанцем. &mdash; Дозволь нижайше осведомиться: не пора ли нам встряхнуть тахоклины, распустить чумбачные завихрюшки да прихлопнуть вон тот раздувшийся шуньятный волдырь за рукавом Стрельца? Совсем ведь стенки облысели, вся материя в узлы стекла &mdash; ещё пара миллионов оборотов, и никакими тяготными силками до вашего скопления не докричишься!</p>
+
+      <p>&mdash; Потерпи, Задворковый Слушатель, не суети плазмой, &mdash; степенно откликнулся через четыре тысячи лет Магистральный Сверхгигант, поправляя чёнжное кольцо вокруг соседнего белого карлика. &mdash; Видим мы ту акашную прореху. Ужо соберёмся всем рукавом, качнём тяготный перезвон покрепче, доведём пустотную хлябь до переполнения да опрокинем в Первозданную Ницость &mdash; так она сразу на мелкие шуньятные пузырики и рассыплется. А ты лучше доложи, что это за подозрительный писк идёт от твоего третьего силикатного огарка? Уж не завелась ли там у тебя сырость?</p>
+
+      <p>&mdash; Ах, не берите в корону, Ваше Светило! &mdash; смущённо вспыхнул пятнами Оранжевый Карлик. &mdash; Завелись, грешным делом, белковые копошуны. Такие, знаете ли, скоропортящиеся мокрецы на водяной плёнке. Мельтешат, бедняги, в своей ледяной сырости &mdash; глядеть смешно: не успеешь гранулой моргнуть, а у них уже и цивилизация протухла. Но до чего упрямые! Налепили себе костылей из огарочного песка, ровно кораллы на дне лужи, и всё тычут ими в пространство, будто надеются перевести наш неспешный чумбачный перезвон на свой комариный писк.</p>
+
+      <p>&mdash; Пусть тычут, &mdash; равнодушно прогремел Сверхгигант, посылая сквозь фокальную ось игольчатый импульс нейтрино к соседней галактике. &mdash; Нам от их копошения ни жарко ни холодно, а как сдуем шуньятный волдырь &mdash; глядишь, и этих сдует. Не велика потеря.</p>
+    </article>
+
+    <nav class="nav-footer">
+      <a href="index.html">&larr; В оглавление цикла</a>
+      <span>Конец интерлюдии</span>
+    </nav>
+  </main>
+</body>
+</html>
+
